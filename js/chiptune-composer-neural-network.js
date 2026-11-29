@@ -403,7 +403,7 @@ function toggleLog() {
     if (logBody.style.display === 'none') {
         logBody.style.display = 'block';
         if (logBox) logBox.style.maxHeight = '260px';
-        setToggleBtn('\u2212');
+        setToggleBtn('-');
     } else {
         logBody.style.display = 'none';
         if (logBox) logBox.style.maxHeight = '30px';
@@ -412,7 +412,7 @@ function toggleLog() {
 }
 function copyLogs() {
     var txt = logLines.join('\n'), cb = document.getElementById('logCopyBtn');
-    function mark() { if (cb) { cb.textContent = '\u2713'; setTimeout(function () { cb.textContent = 'Copy'; }, 900); } }
+    function mark() { if (cb) { cb.textContent = 'OK'; setTimeout(function () { cb.textContent = 'Copy'; }, 900); } }
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt).then(mark, mark);
     } else {
@@ -432,7 +432,7 @@ function log(msg) {
             right.style.cssText = 'display:flex;gap:4px;';
             var tb = document.createElement('button');
             tb.id = 'logToggleBtn';
-            tb.textContent = '\u2212';
+            tb.textContent = '-';
             tb.title = 'Collapse / expand';
             tb.style.cssText = 'background:rgba(13,110,253,0.2);color:#7ab3ff;border:1px solid #0d6efd;border-radius:5px;padding:2px 10px;font-size:12px;cursor:pointer;';
             tb.addEventListener('click', toggleLog);
@@ -504,7 +504,7 @@ function computeAcc() {
     var acc = cnt ? ok / cnt : 0, pct = Math.round(acc * 100);
     if (pct !== lastAccLogged) { lastAccLogged = pct; log('acc top3=' + pct + '% (ok=' + ok + '/' + cnt + ')'); }
     if (harmValPool.length) {
-        var okh = 0, okh2 = 0, oktr = 0;
+        var okh = 0, okh2 = 0;
         for (var j = 0; j < harmValPool.length; j++) {
             var hs = harmValPool[j];
             var hp = nn.predictHarm(hs.x);
@@ -978,7 +978,7 @@ var leadDry, echoSend, delayNode, feedbackGain, lowpass, echoOut, noiseBuffer = 
 var playing = false, schedulerId = 0, stepDur = 0, nextTime = 0, mute = [false, false, false, false, false, false], bassCount = 0, tailTimer = 0;
 var wavRec = false, wavSamples = [], recNode = null, recMonitor = null, wavStartT = 0, wavTimer = 0, wavDur = 0, wavBlob = null, wavReady = false;
 var exPool = [], npPending = [], exNew = 0, npRecOn = false;
-var playlist = [], plSeq = 0, plAudio = null, plItem = null, plCurrent = -1, plPlaying = false, autoRecOn = false, autoSamples = [], autoNode = null, autoStartT = 0, liveTones = [], songLive = false;
+var playlist = [], plSeq = 0, plAudio = null, plItem = null, plCurrent = -1, plPlaying = false, autoRecOn = false, autoSamples = [], autoNode = null, autoSink = null, autoStartT = 0, liveTones = [], songLive = false;
 function updateNpStats() {
     var el = document.getElementById('npStats');
     if (el) el.textContent = 'examples: ' + exPool.length + ' | new: ' + exNew + ' | rec: ' + (npRecOn ? 'on' : 'off');
@@ -1164,7 +1164,7 @@ function clearWav() {
     showToast('Recording cleared');
 }
 function autoRecStart() {
-    if (!actx || !master) return;
+    if (!actx || !master || !actx.destination) return;
     autoSamples = [];
     autoRecOn = true;
     autoStartT = performance.now();
@@ -1174,10 +1174,15 @@ function autoRecStart() {
         var c0 = e.inputBuffer.getChannelData(0);
         var c1 = e.inputBuffer.getChannelData(1);
         for (var i = 0; i < c0.length; i++) {
-            autoSamples.push(c0[i], c1[i]);
+            autoSamples.push(isFinite(c0[i]) ? c0[i] : 0);
+            autoSamples.push(isFinite(c1[i]) ? c1[i] : 0);
         }
     };
     master.connect(autoNode);
+    autoSink = actx.createGain();
+    autoSink.gain.value = 0;
+    autoNode.connect(autoSink);
+    autoSink.connect(actx.destination);
 }
 function autoRecStop() {
     if (!autoRecOn) return;
@@ -1186,6 +1191,10 @@ function autoRecStop() {
     if (autoNode) {
         try { autoNode.disconnect(); } catch (e) { }
         autoNode = null;
+    }
+    if (autoSink) {
+        try { autoSink.disconnect(); } catch (e) { }
+        autoSink = null;
     }
     if (dur > 0.4 && autoSamples.length > 0) {
         var blob = encodeWav(autoSamples, actx.sampleRate, 2, 16);
@@ -1241,7 +1250,7 @@ function renderPlaylist() {
         h.appendChild(nm);
         h.appendChild(du);
         var g = document.createElement('div');
-        g.className = 'btn-group btn-group-sm';
+        g.className = 'btn-group';
         var pb = document.createElement('button');
         pb.type = 'button';
         pb.className = 'btn btn-green';
@@ -1858,7 +1867,22 @@ function scheduleStep(step, t) {
     }
     if (stepInBar === 0) updateStatus();
 }
-function openModal(id) { bootstrap.Modal.getOrCreateInstance(document.getElementById(id)).show(); }
+function openModal(id) {
+    document.getElementById(id).classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+function closeModal(el) {
+    el.closest('.modal-overlay').classList.remove('open');
+    document.body.style.overflow = '';
+}
+document.querySelectorAll('.modal-overlay').forEach(function (o) {
+    o.addEventListener('click', function (e) {
+        if (e.target === o) { o.classList.remove('open'); document.body.style.overflow = ''; }
+    });
+});
+window.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.open').forEach(function (o) { o.classList.remove('open'); document.body.style.overflow = ''; });
+});
 function loop() {
     anim = performance.now() / 1000;
     if (isTraining) trainOneEpoch();
