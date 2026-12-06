@@ -66,9 +66,9 @@
         }
     </script>
     <meta name="theme-color" content="#0d1117">
-    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="uikit/css/uikit.min.css" rel="stylesheet">
     <link href="css/bootstrap/bootstrap_icons/bootstrap-icons.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5">
@@ -80,16 +80,16 @@
 <nav class="fixed-top-nav">
     <div class="nav-container">
         <div class="nav-left">
-            <button class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Toggle navigation menu">
-                <i class="bi bi-list" aria-hidden="true"></i>
-            </button>
+            <a class="uk-navbar-toggle uk-hidden@m app-burger" href="#offcanvas-menu" uk-toggle aria-label="Toggle navigation menu">
+                <span uk-navbar-toggle-icon></span>
+            </a>
             <a href="/" class="nav-logo" aria-label="View Home page">
                 <img alt="logo" src="/android-chrome-192x192.png" style="width: 36px">
                 <span class="logo-text">Smart Legion Lab</span>
             </a>
         </div>
 
-        <div class="d-none d-lg-flex gap-3 mx-auto main-links">
+        <div class="main-links uk-visible@m">
             <a href="/" class="small text-primary" aria-label="View Home">Home</a>
             <a href="/projects.html" class="small text-light" aria-label="View Projects">Projects</a>
             <a href="/research.html" class="small text-light" aria-label="View Research">Research</a>
@@ -108,38 +108,20 @@
     </div>
 </nav>
 
-<div class="sidebar-overlay" id="sidebarOverlay"></div>
-
-<div class="boot-sidebar" id="bootSidebar">
-    <button class="sidebar-close" id="sidebarClose" aria-label="Close navigation menu">
-        <i class="bi bi-x-lg" aria-hidden="true"></i>
-    </button>
-
-    <div class="sidebar-header">
-        <a href="/" class="nav-logo">
-            <img alt="logo" src="/android-chrome-192x192.png" style="width: 36px">
-            <span class="logo-text">Smart Legion Lab</span>
-        </a>
-    </div>
-
-    <div class="sidebar-menu">
-        <a href="/" class="menu-item active"><i class="bi bi-house"></i><span>Home</span></a>
-        <a href="/projects.html" class="menu-item"><i class="bi bi-code-slash"></i><span>Projects</span></a>
-        <a href="/research.html" class="menu-item"><i class="bi bi-mortarboard"></i><span>Research & Publications</span></a>
-        <a href="/ecosystems.html" class="menu-item"><i class="bi bi-diagram-3"></i><span>Ecosystems</span></a>
-        <a href="/applications.html" class="menu-item"><i class="bi bi-grid-3x3-gap-fill"></i><span>Applications</span></a>
-        <a href="/interactive.html" class="menu-item"><i class="bi bi-cpu"></i><span>Interactive</span></a>
-        <a href="/libraries.html" class="menu-item"><i class="bi bi-box-seam"></i><span>Libraries</span></a>
-        <a href="/articles.html" class="menu-item"><i class="bi bi-newspaper"></i><span>Articles</span></a>
-        <a href="/about.html" class="menu-item"><i class="bi bi-people"></i><span>About</span></a>
-    </div>
-
-    <div class="sidebar-footer">
-        <p>©
-            <a class="author-link" target="_blank" href="https://github.com/smartlegionlab">
-                Smart Legion Lab
-            </a>
-        </p>
+<div id="offcanvas-menu" uk-offcanvas="overlay: true">
+    <div class="uk-offcanvas-bar">
+        <a class="uk-offcanvas-close uk-position-top-right" href="#" uk-close aria-label="Close menu"></a>
+        <ul class="uk-nav uk-nav-default app-side-nav">
+            <li class="uk-active"><a href="/"><i class="bi bi-house uk-margin-small-right"></i>Home</a></li>
+            <li><a href="/projects.html"><i class="bi bi-code-slash uk-margin-small-right"></i>Projects</a></li>
+            <li><a href="/research.html"><i class="bi bi-mortarboard uk-margin-small-right"></i>Research &amp; Publications</a></li>
+            <li><a href="/ecosystems.html"><i class="bi bi-diagram-3 uk-margin-small-right"></i>Ecosystems</a></li>
+            <li><a href="/applications.html"><i class="bi bi-grid-3x3-gap-fill uk-margin-small-right"></i>Applications</a></li>
+            <li><a href="/interactive.html"><i class="bi bi-cpu uk-margin-small-right"></i>Interactive</a></li>
+            <li><a href="/libraries.html"><i class="bi bi-box-seam uk-margin-small-right"></i>Libraries</a></li>
+            <li><a href="/articles.html"><i class="bi bi-newspaper uk-margin-small-right"></i>Articles</a></li>
+            <li><a href="/about.html"><i class="bi bi-people uk-margin-small-right"></i>About</a></li>
+        </ul>
     </div>
 </div>
 
@@ -153,146 +135,96 @@
 
 <main class="container custom-margin-top">
 
-    <h1 class="text-center text-primary">Smart Legion <sup class="text-warning">Lab</sup></h1>
+    <h1 class="uk-text-center text-primary">Smart Legion <sup class="text-warning">Lab</sup></h1>
 
-
-    <p class="text-light text-center">
+    <p class="text-light uk-text-center">
         <span class="text-primary">Smart Legion</span> <sup class="text-warning">Lab</sup> is the official website of
         the laboratory specializing in comprehensive software engineering,
         system architecture, and fundamental paradigms.
-        <br/>
-        <br/>
-        The lab develops cross-platform <a class="text-decoration-none" href="ecosystems.html">ecosystems</a>,
-        core <a class="text-decoration-none" href="projects.html">software</a> components, end-user
-        <a class="text-decoration-none" href="applications.html">applications</a> and specialized
-        <a class="text-decoration-none" href="libraries.html">libraries</a>.
+        <br>
+        The lab develops cross-platform <a class="text-primary" href="ecosystems.html">ecosystems</a>,
+        core <a class="text-primary" href="projects.html">software</a> components, end-user
+        <a class="text-primary" href="applications.html">applications</a> and specialized
+        <a class="text-primary" href="libraries.html">libraries</a>.
         The foundation of SmartLegionLab's engineering focus lies in the
-        <a class="text-decoration-none" href="research.html">research</a>, design, and practical deployment of
+        <a class="text-primary" href="research.html">research</a>, design, and practical deployment of
         fundamental architectural paradigms.
     </p>
 
     <hr>
 
-    <div class="text-center mt-1 p-3 d-flex justify-content-center gap-2 flex-wrap">
-        <a href="/about.html" class="btn btn-sm btn-outline-warning">
-            About
-        </a>
-        <a target="_blank" href="https://github.com/smartlegionlab" class="btn btn-sm btn-outline-warning">
-            GitHub <i class="bi bi-box-arrow-in-up-right"></i>
-        </a>
-        <a target="_blank" href="https://zenodo.org/communities/smartlegionlab" class="btn btn-sm btn-outline-warning">
-            Zenodo <i class="bi bi-box-arrow-in-up-right"></i>
-        </a>
-        <a href="mailto:smartlegionlab@gmail.com" class="btn btn-sm btn-outline-warning">
-            Email <i class="bi bi-envelope ms-1"></i>
-        </a>
+    <div class="uk-flex uk-flex-center uk-flex-wrap uk-child-width-auto uk-grid-small uk-margin-top uk-padding" uk-grid>
+        <div><a href="/about.html" class="uk-button uk-button-default uk-button-small">About</a></div>
+        <div><a target="_blank" rel="noopener" href="https://github.com/smartlegionlab" class="uk-button uk-button-default uk-button-small">GitHub <i class="bi bi-box-arrow-in-up-right uk-margin-small-left"></i></a></div>
+        <div><a target="_blank" rel="noopener" href="https://zenodo.org/communities/smartlegionlab" class="uk-button uk-button-default uk-button-small">Zenodo <i class="bi bi-box-arrow-in-up-right uk-margin-small-left"></i></a></div>
+        <div><a href="mailto:smartlegionlab@gmail.com" class="uk-button uk-button-default uk-button-small">Email <i class="bi bi-envelope uk-margin-small-left"></i></a></div>
     </div>
 
-    <div class="container py-3">
-        <div class="row text-center">
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="projects">93</span>+
-                    </span>
-                    <i class="bi bi-code-slash text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Projects</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/projects.html" class="btn btn-sm btn-outline-primary me-2">View Projects →</a>
-                    </div>
-                </div>
+    <div class="uk-container">
+        <div class="uk-child-width-1-2@s uk-child-width-1-4@m uk-grid-small uk-grid-match uk-margin-top" uk-grid>
+            <div>
+                <a href="/projects.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="projects">93</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-code-slash"></i></span>
+                    <span class="app-tile-title">Projects</span>
+                    <span class="app-tile-more">Browse projects <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="research">4</span>+
-                    </span>
-                    <i class="bi bi-mortarboard text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Research & Publications</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/research.html" class="btn btn-sm btn-outline-primary me-2">View Research →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/research.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="research">4</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-mortarboard"></i></span>
+                    <span class="app-tile-title">Research &amp; Publications</span>
+                    <span class="app-tile-more">Read research <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="ecosystems">8</span>+
-                    </span>
-                    <i class="bi bi-diagram-3 text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Ecosystems</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/ecosystems.html" class="btn btn-sm btn-outline-primary me-2">View Ecosystems →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/ecosystems.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="ecosystems">8</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-diagram-3"></i></span>
+                    <span class="app-tile-title">Ecosystems</span>
+                    <span class="app-tile-more">Browse ecosystems <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="applications">50</span>+
-                    </span>
-                    <i class="bi bi-grid-3x3-gap text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Applications</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/applications.html" class="btn btn-sm btn-outline-primary me-2">View Applications →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/applications.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="applications">50</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-grid-3x3-gap"></i></span>
+                    <span class="app-tile-title">Applications</span>
+                    <span class="app-tile-more">Browse applications <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                       <span data-smart-key="interactive">13</span>+
-                    </span>
-                    <i class="bi bi-joystick text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Interactive</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/interactive.html" class="btn btn-sm btn-outline-primary me-2">View Interactive →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/interactive.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="interactive">13</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-joystick"></i></span>
+                    <span class="app-tile-title">Interactive</span>
+                    <span class="app-tile-more">Open demos <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="libraries">35</span>+
-                    </span>
-                    <i class="bi bi-box-seam text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Libraries</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/libraries.html" class="btn btn-sm btn-outline-primary me-2">View Libraries →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/libraries.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="libraries">35</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-box-seam"></i></span>
+                    <span class="app-tile-title">Libraries</span>
+                    <span class="app-tile-more">Browse libraries <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        <span data-smart-key="articles">4</span>+
-                    </span>
-                    <i class="bi bi-newspaper text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">Articles</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/articles.html" class="btn btn-sm btn-outline-primary me-2">View Articles →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/articles.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge"><span data-smart-key="articles">4</span>+</span>
+                    <span class="app-tile-icon"><i class="bi bi-newspaper"></i></span>
+                    <span class="app-tile-title">Articles</span>
+                    <span class="app-tile-more">Read articles <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12 col-12 mb-3">
-                <div class="p-3 card-custom position-relative explore-block-style rounded">
-                    <span class="badge text-light rounded-pill position-absolute smart-badge">
-                        15+ years
-                    </span>
-                    <i class="bi bi-person text-primary fs-1"></i>
-                    <div class="fw-bold mt-2 text-light">About</div>
-                    <hr>
-                    <div class="text-center mt-4">
-                        <a href="/about.html" class="btn btn-sm btn-outline-primary me-2">View About →</a>
-                    </div>
-                </div>
+            <div>
+                <a href="/about.html" class="card-custom explore-block-style app-tile uk-position-relative uk-flex uk-flex-column">
+                    <span class="smart-badge">15+ years</span>
+                    <span class="app-tile-icon"><i class="bi bi-person"></i></span>
+                    <span class="app-tile-title">About</span>
+                    <span class="app-tile-more">About the lab <i class="bi bi-arrow-right"></i></span>
+                </a>
             </div>
         </div>
     </div>
@@ -307,7 +239,7 @@
                 Smart Legion Lab
             </a> |
             <a href="https://github.com/smartlegionlab/smartlegionlab.github.io" target="_blank">
-                <span data-smart-version>v7.8.5</span>
+                <span data-smart-version>v7.9.0</span>
             </a> |
             <a href="/smartlegionlab-map.html" target="_blank">
                 Site Map
@@ -336,13 +268,13 @@
 
 <div id="background-trigger" hidden></div>
 
-<script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="uikit/js/uikit.min.js"></script>
+<script src="uikit/js/uikit-icons.min.js"></script>
 <script src="js/config.js"></script>
 <script src="js/stats-manager.js"></script>
 <script src="js/background-dispatcher.js"></script>
 <script src="js/scroll-manager.js"></script>
 <script src="js/console.js"></script>
-<script src="js/sidebar.js"></script>
 
 </body>
 </html>
