@@ -27,6 +27,7 @@
     <link href="../uikit/css/uikit.min.css" rel="stylesheet">
     <link href="../css/bootstrap/bootstrap_icons/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/gallery.css?v=3">
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5">
@@ -114,11 +115,11 @@
     </div>
 
 
-    <div class="uk-margin-bottom">
+    <div class="uk-margin-bottom" uk-lightbox="animation: scale">
         <div class="app-sheet app-sheet-pad">
             <div class="uk-grid-small uk-flex-center" uk-grid>
                 <div class="uk-width-1-1 uk-width-5-6@m">
-                    <a href="https://github.com/smartlegionlab/SmartMarkdownConverterCSharp/raw/master/data/images/smart-markdown-converter-cs.png" target="_blank">
+                    <a href="https://github.com/smartlegionlab/SmartMarkdownConverterCSharp/raw/master/data/images/smart-markdown-converter-cs.png" data-type="image" data-caption="Smart Markdown Converter Interface">
                         <img src="https://github.com/smartlegionlab/SmartMarkdownConverterCSharp/raw/master/data/images/smart-markdown-converter-cs.png" class="uk-width-1-1" alt="Smart Markdown Converter Interface" referrerpolicy="no-referrer">
                     </a>
                 </div>
@@ -273,7 +274,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
                 Smart Legion Lab
             </a> |
             <a href="https://github.com/smartlegionlab/smartlegionlab.github.io" target="_blank">
-                <span data-smart-version>v7.12.0</span>
+                <span data-smart-version>v7.13.0</span>
             </a> |
             <a href="/smartlegionlab-map.html" target="_blank">
                 Site Map
@@ -311,6 +312,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 <script src="../js/scroll-manager.js"></script>
 
 <script src="../js/console.js"></script>
+<script src="../js/lightbox.js"></script>
 
 </body>
 </html>

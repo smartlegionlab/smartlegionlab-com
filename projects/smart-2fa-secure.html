@@ -27,6 +27,7 @@
     <link href="../uikit/css/uikit.min.css" rel="stylesheet">
     <link href="../css/bootstrap/bootstrap_icons/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/gallery.css?v=3">
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5">
@@ -218,10 +219,10 @@ twine upload dist/*</pre>
             </li>
             <li>
                 <a class="uk-accordion-title" href="#"><i class="bi bi-bar-chart uk-margin-small-right text-primary"></i> Test Coverage</a>
-                <div class="uk-accordion-content">
+                <div class="uk-accordion-content" uk-lightbox="animation: scale">
                 <div class="uk-grid-small uk-flex-center" uk-grid>
                     <div class="uk-width-1-1 uk-width-2-3@m">
-                        <a href="https://github.com/smartlegionlab/smart-2fa-secure/raw/master/data/images/cov.png" target="_blank">
+                        <a href="https://github.com/smartlegionlab/smart-2fa-secure/raw/master/data/images/cov.png" data-type="image" data-caption="Test Coverage">
                             <img src="https://raw.githubusercontent.com/smartlegionlab/smart-2fa-secure/master/data/images/cov.png" class="uk-width-1-1" alt="Test Coverage" referrerpolicy="no-referrer">
                         </a>
                     </div>
@@ -266,7 +267,7 @@ twine upload dist/*</pre>
                 Smart Legion Lab
             </a> |
             <a href="https://github.com/smartlegionlab/smartlegionlab.github.io" target="_blank">
-                <span data-smart-version>v7.12.0</span>
+                <span data-smart-version>v7.13.0</span>
             </a> |
             <a href="/smartlegionlab-map.html" target="_blank">
                 Site Map
@@ -304,6 +305,7 @@ twine upload dist/*</pre>
 <script src="../js/scroll-manager.js"></script>
 
 <script src="../js/console.js"></script>
+<script src="../js/lightbox.js"></script>
 
 </body>
 </html>

@@ -27,6 +27,7 @@
     <link href="../uikit/css/uikit.min.css" rel="stylesheet">
     <link href="../css/bootstrap/bootstrap_icons/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/gallery.css?v=3">
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5">
@@ -224,10 +225,10 @@ pytest --cov --cov-report=html</pre>
             </li>
             <li>
                 <a class="uk-accordion-title" href="#"><i class="bi bi-images uk-margin-small-right text-primary"></i> Screenshots</a>
-                <div class="uk-accordion-content">
+                <div class="uk-accordion-content" uk-lightbox="animation: scale">
                 <div class="uk-grid-small uk-flex-center" uk-grid>
                     <div class="uk-width-1-1 uk-width-2-3@m">
-                        <a href="https://raw.githubusercontent.com/smartlegionlab/commandpack/master/data/images/commandpack.png" target="_blank">
+                        <a href="https://raw.githubusercontent.com/smartlegionlab/commandpack/master/data/images/commandpack.png" data-type="image" data-caption="commandpack">
                             <img src="https://raw.githubusercontent.com/smartlegionlab/commandpack/master/data/images/commandpack.png" class="uk-width-1-1" alt="commandpack" referrerpolicy="no-referrer">
                         </a>
                     </div>
@@ -272,7 +273,7 @@ pytest --cov --cov-report=html</pre>
                 Smart Legion Lab
             </a> |
             <a href="https://github.com/smartlegionlab/smartlegionlab.github.io" target="_blank">
-                <span data-smart-version>v7.12.0</span>
+                <span data-smart-version>v7.13.0</span>
             </a> |
             <a href="/smartlegionlab-map.html" target="_blank">
                 Site Map
@@ -310,6 +311,7 @@ pytest --cov --cov-report=html</pre>
 <script src="../js/scroll-manager.js"></script>
 
 <script src="../js/console.js"></script>
+<script src="../js/lightbox.js"></script>
 
 </body>
 </html>
