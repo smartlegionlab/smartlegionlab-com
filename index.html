@@ -68,7 +68,7 @@
     <meta name="theme-color" content="#0d1117">
     <link href="uikit/css/uikit.min.css" rel="stylesheet">
     <link href="css/bootstrap/bootstrap_icons/bootstrap-icons.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=7.18.0">
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5">
@@ -80,25 +80,14 @@
 <nav class="fixed-top-nav">
     <div class="nav-container">
         <div class="nav-left">
-            <a class="uk-navbar-toggle uk-hidden@m app-burger" href="#offcanvas-menu" uk-toggle aria-label="Toggle navigation menu">
-                <span uk-navbar-toggle-icon></span>
-            </a>
             <a href="/" class="nav-logo" aria-label="View Home page">
                 <img alt="logo" src="/android-chrome-192x192.png" style="width: 36px">
                 <span class="logo-text">Smart Legion Lab</span>
             </a>
         </div>
-        <div class="main-links uk-visible@m">
-            <a href="/" class="small text-primary" aria-label="View Home">Home</a>
-            <a href="/projects.html" class="small text-light" aria-label="View Projects">Projects</a>
-            <a href="/research.html" class="small text-light" aria-label="View Research">Research</a>
-            <a href="/ecosystems.html" class="small text-light" aria-label="View Ecosystems">Ecosystems</a>
-            <a href="/applications.html" class="small text-light" aria-label="View Applications">Applications</a>
-            <a href="/interactive.html" class="small text-light" aria-label="View Interactive">Interactive</a>
-            <a href="/libraries.html" class="small text-light" aria-label="View Libraries">Libraries</a>
-            <a href="/articles.html" class="small text-light" aria-label="View Articles">Articles</a>
-            <a href="/about.html" class="small text-light" aria-label="View About">About</a>
-        </div>
+        <button type="button" class="app-burger" uk-toggle="target: #offcanvas-menu" aria-label="Toggle navigation menu">
+            <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
     </div>
     <div class="nav-progress">
         <div class="nav-progress-bar"></div>
@@ -122,14 +111,6 @@
         </ul>
     </nav>
 </div>
-
-<div class="scroll-progress">
-    <div class="scroll-progress-bar"></div>
-</div>
-
-<button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
-    <i class="bi bi-chevron-up" aria-hidden="true"></i>
-</button>
 
 <main class="container custom-margin-top">
 
@@ -227,42 +208,143 @@
         </div>
     </div>
 
+    <hr class="uk-margin-large-top">
+
+    <h2 class="section-title uk-h3">From idea to release</h2>
+    <p class="small text-secondary uk-margin-medium-bottom">How a project is carried out: the path from an idea to a ready-to-use product.</p>
+    <div class="uk-child-width-1-1 uk-child-width-1-2@m uk-child-width-1-3@l uk-grid-small uk-grid-match" uk-grid>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">01</span>
+                <span class="app-home-title">Idea</span>
+                <span class="app-home-text">What the project is, why it is needed and which problem it changes: the purpose, the scope and the expected outcome.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">02</span>
+                <span class="app-home-title">Architecture</span>
+                <span class="app-home-text">Universal design for any project: components, interfaces, data model, cross-language contracts and platform boundaries.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">03</span>
+                <span class="app-home-title">Core</span>
+                <span class="app-home-text">One implementation of the shared logic, independent of language and platform, so it can be ported and reused.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">04</span>
+                <span class="app-home-title">Packages</span>
+                <span class="app-home-text">Reusable libraries for PyPI, crates.io and other registries, built from one specification and identical test vectors.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">05</span>
+                <span class="app-home-title">Clients</span>
+                <span class="app-home-text">Applications on top of the core, or standalone implementations of the same idea for desktop, web, Android, CLI and TUI.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">06</span>
+                <span class="app-home-title">Release</span>
+                <span class="app-home-text">Ready-to-use products: installable applications, published packages, documentation, versioning, CI and signed artefacts.</span>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-title uk-h3 uk-margin-large-top">How research is carried out</h2>
+    <p class="small text-secondary uk-margin-medium-bottom">Research produces new paradigms: approaches that replace the established ones and change what a system can do.</p>
+    <div class="uk-child-width-1-1 uk-child-width-1-2@m uk-child-width-1-4@l uk-grid-small uk-grid-match" uk-grid>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">01</span>
+                <span class="app-home-title">Paradigm</span>
+                <span class="app-home-text">A new approach that replaces the established one: what the current model cannot do and how the new paradigm changes the result.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">02</span>
+                <span class="app-home-title">Research and experiments</span>
+                <span class="app-home-text">The paradigm is formalised and tested on real implementations: models, proofs, measurements and comparison with existing approaches.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">03</span>
+                <span class="app-home-title">Preprint and DOI</span>
+                <span class="app-home-text">The result is published as an open-access preprint on Zenodo with a registered DOI before the work is finished.</span>
+            </div>
+        </div>
+        <div>
+            <div class="card-custom explore-block-style app-home-card uk-position-relative">
+                <span class="app-home-step">04</span>
+                <span class="app-home-title">Implementations</span>
+                <span class="app-home-text">Working projects built on the new paradigm, published in the catalogue and showing better results than the approaches they replace.</span>
+            </div>
+        </div>
+    </div>
+
 </main>
 
-<footer class="content-section">
-    <div class="sidebar-footer">
-        <p>©
-            <span id="currentYear">2026</span>
-            <a class="author-link" target="_blank" href="https://github.com/smartlegionlab">
-                Smart Legion Lab
-            </a> |
-            <a href="https://github.com/smartlegionlab/smartlegionlab.github.io" target="_blank">
-                <span data-smart-version>v7.13.0</span>
-            </a> |
-            <a href="/smartlegionlab-map.html" target="_blank">
-                Site Map
-            </a>
-        </p>
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div class="site-footer-grid">
+            <div>
+                <div class="site-footer-brand">
+                    <img src="/android-chrome-192x192.png" alt="Smart Legion Lab logo">
+                    <span class="site-footer-brand-name">Smart Legion Lab</span>
+                    <span class="site-footer-version" data-smart-version></span>
+                </div>
+                <p class="site-footer-desc">
+                    Software laboratory for cross-platform ecosystems: research models with registered DOIs,
+                    cross-language cores, libraries on PyPI and crates.io, and client applications for desktop,
+                    web, mobile, CLI and automation.
+                </p>
+            </div>
+            <div>
+                <h4 class="site-footer-title">Catalogue</h4>
+                <ul class="site-footer-links">
+                    <li><a href="/projects.html"><i class="bi bi-code-slash" aria-hidden="true"></i>Projects</a></li>
+                    <li><a href="/ecosystems.html"><i class="bi bi-diagram-3" aria-hidden="true"></i>Ecosystems</a></li>
+                    <li><a href="/applications.html"><i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i>Applications</a></li>
+                    <li><a href="/libraries.html"><i class="bi bi-box-seam" aria-hidden="true"></i>Libraries</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="site-footer-title">Research</h4>
+                <ul class="site-footer-links">
+                    <li><a href="/research.html"><i class="bi bi-mortarboard" aria-hidden="true"></i>Research</a></li>
+                    <li><a href="/articles.html"><i class="bi bi-newspaper" aria-hidden="true"></i>Articles</a></li>
+                    <li><a href="/interactive.html"><i class="bi bi-cpu" aria-hidden="true"></i>Interactive</a></li>
+                    <li><a href="https://zenodo.org/communities/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-journal-text" aria-hidden="true"></i>Zenodo</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="site-footer-title">Contact</h4>
+                <ul class="site-footer-links">
+                    <li><a href="mailto:smartlegionlab@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>smartlegionlab@gmail.com</a></li>
+                    <li><a href="https://github.com/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+                    <li><a href="https://gitlab.com/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-gitlab" aria-hidden="true"></i>GitLab</a></li>
+                    <li><a href="https://pypi.org/user/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-box" aria-hidden="true"></i>PyPI</a></li>
+                    <li><a href="https://crates.io/users/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-box2" aria-hidden="true"></i>crates.io</a></li>
+                    <li><a href="https://orcid.org/0009-0006-3427-9611" target="_blank" rel="noopener"><i class="bi bi-person-badge" aria-hidden="true"></i>ORCID</a></li>
+                    <li><a href="https://www.linkedin.com/in/smartlegionlab/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+                    <li><a href="https://dev.to/smartlegionlab" target="_blank" rel="noopener"><i class="bi bi-pencil-square" aria-hidden="true"></i>Dev.to</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer-bottom">
+            <span>&copy; <span id="currentYear">2026</span> <a href="/about.html">Smart Legion Lab</a></span>
+            <span><a href="/profiles/smartlegionlab.html">Profile</a> | <a href="/profiles/alexander-suvorov-sr-resume.html">Resume</a> | <a href="/about.html">About</a> | <a href="/smartlegionlab-map.html">Site Map</a></span>
+        </div>
     </div>
 </footer>
-
-<button id="consoleToggle" class="smart-console-toggle" aria-label="Toggle console">
-    <i class="bi bi-terminal" aria-hidden="true"></i>
-</button>
-
-<div id="devConsole" class="smart-dev-console" style="display: none;">
-    <div style="padding: 8px 12px; background: rgba(13,110,253,0.15); border-bottom: 1px solid #0d6efd;">
-        <span style="color: #7ab3ff; font-size: 12px;">╭─[Smart Legion Lab Console]</span>
-        <button id="consoleClose" aria-label="Close console" style="float: right; background: none; border: none; color: #ff4444; cursor: pointer; font-size: 16px;"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
-    </div>
-    <div id="consoleOutput" style="height: 300px; overflow-y: auto; padding: 8px; color: #7ab3ff; font-size: 11px; line-height: 1.4;">
-        <div style="color: #666;">╰─$ Type 'help' for commands</div>
-    </div>
-    <div style="padding: 6px 10px; border-top: 1px solid #0d6efd;">
-        <span style="color: #7ab3ff; font-size: 11px;">$</span>
-        <input type="text" id="consoleInput" placeholder="command" class="smart-console-input">
-    </div>
-</div>
 
 <div id="background-trigger" hidden></div>
 

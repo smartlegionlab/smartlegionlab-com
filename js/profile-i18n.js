@@ -9,25 +9,25 @@
             ru: 'Александр Суворов ст. · Основатель и главный системный архитектор Smart Legion Lab'
         },
         'doc.description': {
-            en: 'Profile of Alexander Suvorov Sr.: founder and Chief Systems Architect of Smart Legion Lab, full-stack developer and researcher in computer security and information theory. 94 public repositories in 8 technologies, libraries on PyPI and crates.io, 8 ecosystems, 4 publications with DOI.',
-            ru: 'Профиль Александра Суворова ст.: основатель и главный системный архитектор Smart Legion Lab, full-stack разработчик и исследователь в области компьютерной безопасности и теории информации. 94 публичных репозитория, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
+            en: 'Profile of Alexander Suvorov Sr.: founder and Chief Systems Architect of Smart Legion Lab, full-stack developer and researcher in computer security and information theory. 95 public repositories in 8 languages, libraries on PyPI and crates.io, 8 ecosystems, 4 publications with DOI.',
+            ru: 'Профиль Александра Суворова ст.: основатель и главный системный архитектор Smart Legion Lab, full-stack разработчик и исследователь в области компьютерной безопасности и теории информации. 95 публичных репозиториев на 8 языках, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
         },
         'doc.ogTitle': {
             en: 'Alexander Suvorov Sr. · Founder & Chief Systems Architect, Smart Legion Lab',
             ru: 'Александр Суворов ст. · Основатель и главный системный архитектор Smart Legion Lab'
         },
         'doc.ogDescription': {
-            en: 'Founder and Chief Systems Architect of Smart Legion Lab. 94 public repositories, libraries on PyPI and crates.io, 8 ecosystems, 4 publications with DOI.',
-            ru: 'Основатель и главный системный архитектор Smart Legion Lab. 94 публичных репозитория, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
+            en: 'Founder and Chief Systems Architect of Smart Legion Lab. 95 public repositories, libraries on PyPI and crates.io, 8 ecosystems, 4 publications with DOI.',
+            ru: 'Основатель и главный системный архитектор Smart Legion Lab. 95 публичных репозиториев, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
         },
         'doc.twitterDescription': {
-            en: 'Founder of Smart Legion Lab. 94 repositories, libraries on PyPI and crates.io, 8 ecosystems, 4 DOI publications.',
-            ru: 'Основатель Smart Legion Lab. 94 репозитория, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
+            en: 'Founder of Smart Legion Lab. 95 repositories, libraries on PyPI and crates.io, 8 ecosystems, 4 DOI publications.',
+            ru: 'Основатель Smart Legion Lab. 95 репозиториев, библиотеки на PyPI и crates.io, 8 экосистем, 4 публикации с DOI.'
         },
 
         'hero.role': {
-            en: 'Founder and Chief Systems Architect of <strong>Smart Legion Lab</strong>. I design software ecosystems end to end and build them as full-stack products: research publications with DOIs, cross-language cores, libraries published to PyPI and crates.io, and client applications for desktop, web, mobile, CLI and automation.',
-            ru: 'Основатель и главный системный архитектор <strong>Smart Legion Lab</strong>. Проектирую программные экосистемы от начала до конца и довожу их до полноценных продуктов: публикации с DOI, кросс-языковые ядра, библиотеки в PyPI и crates.io и клиентские приложения для десктопа, веба, мобильных платформ, CLI и автоматизации.'
+            en: 'Founder and Chief Systems Architect of <strong>Smart Legion Lab</strong>. I take an idea through architecture and a shared core to reusable packages on PyPI and crates.io and to client applications for desktop, web, mobile, CLI and automation. Research produces new paradigms: approaches that replace the established ones.',
+            ru: 'Основатель и главный системный архитектор <strong>Smart Legion Lab</strong>. Провожу идею через архитектуру и общее ядро к переиспользуемым пакетам в PyPI и crates.io и клиентским приложениям для десктопа, веба, мобильных платформ, CLI и автоматизации. Исследование создаёт новые парадигмы — подходы, заменяющие принятые.'
         },
         'hero.badge.role1': { en: 'Founder &amp; Chief Systems Architect', ru: 'Основатель и главный системный архитектор' },
         'hero.badge.role2': { en: 'Full-Stack Developer', ru: 'Full-stack разработчик' },
@@ -45,16 +45,16 @@
 
         'card.profile': { en: 'Profile', ru: 'Обо мне' },
         'about.1': {
-            en: 'I founded <strong>Smart Legion Lab</strong> and lead its architecture. The laboratory designs software ecosystems in which one idea is carried through every layer: a published research model, a core with a reference implementation, libraries distributed to package registries, and client applications for the platforms the idea requires. As Chief Systems Architect I define the structure, the cross-language contracts and the release process of each ecosystem.',
-            ru: 'Я основал <strong>Smart Legion Lab</strong> и отвечаю за её архитектуру. Лаборатория проектирует программные экосистемы, в которых одна идея проходит через все слои: опубликованная исследовательская модель, ядро с эталонной реализацией, библиотеки в реестрах пакетов и клиентские приложения для нужных платформ. Как главный системный архитектор определяю структуру, кросс-языковые контракты и процесс релизов каждой экосистемы.'
+            en: 'I founded <strong>Smart Legion Lab</strong> and lead its architecture and engineering. A project starts from an idea: what it is, why it is needed and which problem it changes. Then comes the architecture - a universal design with components, interfaces, the data model, cross-language contracts and platform boundaries - and only after that the code: a core that holds the shared logic, reusable packages and client applications. Research in this line produces new paradigms that engineering then turns into working products.',
+            ru: 'Я основал <strong>Smart Legion Lab</strong> и отвечаю за её архитектуру и инженерию. Проект начинается с идеи: что это, зачем это нужно и какую проблему это меняет. Затем идёт архитектура: универсальный проект — компоненты, интерфейсы, модель данных, кросс-языковые контракты и границы платформ. И только после этого код: ядро с общей логикой, переиспользуемые пакеты и клиентские приложения. Исследование в этой линии создаёт новые парадигмы, которые инженерия превращает в работающие продукты.'
         },
         'about.2': {
-            en: 'The result is a catalogue of <strong>94 public repositories</strong> across <strong>Python, Rust, Go, C#, Kotlin, JavaScript, Bash and LaTeX</strong>, with libraries published on <strong>PyPI</strong> and <strong>crates.io</strong>, and clients covering desktop, web, Android, CLI, TUI and terminal automation. The whole catalogue is released software with documentation, tests and version history.',
-            ru: 'Результат — каталог из <strong>94 публичных репозиториев</strong> на <strong>Python, Rust, Go, C#, Kotlin, JavaScript, Bash и LaTeX</strong>, с библиотеками в <strong>PyPI</strong> и <strong>crates.io</strong> и клиентами для десктопа, веба, Android, CLI, TUI и терминальной автоматизации. Весь каталог — это выпущенное ПО с документацией, тестами и историей версий.'
+            en: 'The result is a catalogue of <strong>95 public repositories</strong> across <strong>Python, Rust, JavaScript, C#, Kotlin, Go, Bash and LaTeX</strong>, with libraries published on <strong>PyPI</strong> and <strong>crates.io</strong>, and clients covering desktop, web, Android, CLI, TUI and terminal automation. Cross-language ports share one specification and identical test vectors, and the whole catalogue is released software with documentation, tests and version history.',
+            ru: 'Результат — каталог из <strong>95 публичных репозиториев</strong> на <strong>Python, Rust, JavaScript, C#, Kotlin, Go, Bash и LaTeX</strong>, с библиотеками в <strong>PyPI</strong> и <strong>crates.io</strong> и клиентами для десктопа, веба, Android, CLI, TUI и терминальной автоматизации. Кросс-языковые порты опираются на единую спецификацию и общие тестовые векторы, а весь каталог — это выпущенное ПО с документацией, тестами и историей версий.'
         },
         'about.3': {
-            en: 'My research specialisation is <strong>computer security and information theory</strong>. Four paradigms are published in open access on Zenodo with registered DOIs, and each of them is backed by a working reference implementation rather than a prototype.',
-            ru: 'Моя исследовательская специализация — <strong>компьютерная безопасность и теория информации</strong>. Четыре парадигмы опубликованы в открытом доступе на Zenodo с зарегистрированными DOI, и за каждой стоит работающая эталонная реализация, а не прототип.'
+            en: 'Research produces paradigms: new approaches that replace the established ones. A paradigm is formalised and tested on real implementations, published as an open-access preprint on Zenodo with a registered DOI, and then delivered as working projects in this catalogue. Four paradigms are published this way, each with an implementation that shows better results than the approach it replaces.',
+            ru: 'Исследование создаёт парадигмы — новые подходы, заменяющие принятые. Парадигма формализуется и проверяется на реальных реализациях, публикуется как препринт в открытом доступе на Zenodo с зарегистрированным DOI, а затем доводится до работающих проектов в этом каталоге. Так опубликованы четыре парадигмы, и у каждой есть реализация, которая показывает лучший результат, чем подход, который она заменяет.'
         },
         'about.4': {
             en: 'I work across the whole stack and take responsibility for the full cycle: architecture, research, implementation, quality assurance, packaging, CI and delivery.',
@@ -67,20 +67,20 @@
             ru: '<strong>Системная архитектура</strong> — проектирование экосистем, кросс-языковые контракты, модульные ядра и релизные пайплайны, которые держат десятки репозиториев в согласованном состоянии.'
         },
         'what.2': {
-            en: '<strong>Security and information theory research</strong> - paradigms for data storage, transmission and protection, and a structural-statistical method for NP-complete problems, each published and implemented.',
-            ru: '<strong>Исследования в области безопасности и теории информации</strong> — парадигмы хранения, передачи и защиты данных и структурно-статистический метод для NP-полных задач: каждое направление опубликовано и реализовано.'
-        },
-        'what.3': {
             en: '<strong>Full-stack development</strong> - backends on Django and Flask with Redis-backed storage, desktop GUI applications, web interfaces, Android clients and terminal tools.',
             ru: '<strong>Full-stack разработка</strong> — серверы на Django и Flask с хранилищем на Redis, десктопные GUI, веб-интерфейсы, клиенты для Android и терминальные инструменты.'
         },
-        'what.4': {
+        'what.3': {
             en: '<strong>Cross-language libraries</strong> - one specification and one set of test vectors implemented in Python, Rust, Go, C#, Kotlin and JavaScript, packaged for PyPI, crates.io and GitHub releases.',
             ru: '<strong>Кросс-языковые библиотеки</strong> — одна спецификация и один набор тест-векторов, реализованные на Python, Rust, Go, C#, Kotlin и JavaScript и упакованные для PyPI, crates.io и GitHub releases.'
         },
+        'what.4': {
+            en: '<strong>Quality and delivery</strong> - automated test suites, static analysis, CI pipelines, reproducible builds and published release artefacts.',
+            ru: '<strong>Качество и поставка</strong> — автоматические тесты, статический анализ, CI-пайплайны, воспроизводимые сборки и опубликованные артефакты релизов.'
+        },
         'what.5': {
-            en: '<strong>Security engineering</strong> - zero-storage password systems, TOTP two-factor authentication, SSH key management and automation of repository access.',
-            ru: '<strong>Инженерия безопасности</strong> — парольные системы без хранения, двухфакторная аутентификация TOTP, управление SSH-ключами и автоматизация доступа к репозиториям.'
+            en: '<strong>Security and information theory research</strong> - paradigms for data storage, transmission and protection, and a structural-statistical method for NP-complete problems, each published and implemented.',
+            ru: '<strong>Исследования в области безопасности и теории информации</strong> — парадигмы хранения, передачи и защиты данных и структурно-статистический метод для NP-полных задач: каждое направление опубликовано и реализовано.'
         },
         'what.6': {
             en: '<strong>Algorithms and optimisation</strong> - exact branch and bound, heuristics and benchmark frameworks for NP-hard problems, plus deterministic data generators.',
@@ -91,8 +91,8 @@
             ru: '<strong>Машинное обучение</strong> — многослойные перцептроны, написанные с нуля, обучающиеся в браузере и поставляемые с портами на Python и Rust.'
         },
         'what.8': {
-            en: '<strong>Quality and delivery</strong> - automated test suites, static analysis, CI pipelines, reproducible builds and published release artefacts.',
-            ru: '<strong>Качество и поставка</strong> — автоматические тесты, статический анализ, CI-пайплайны, воспроизводимые сборки и опубликованные артефакты релизов.'
+            en: '<strong>Security engineering</strong> - zero-storage password systems, TOTP two-factor authentication, SSH key management and automation of repository access.',
+            ru: '<strong>Инженерия безопасности</strong> — парольные системы без хранения, двухфакторная аутентификация TOTP, управление SSH-ключами и автоматизация доступа к репозиториям.'
         },
 
         'card.research': { en: 'Research &amp; Publications', ru: 'Исследования и публикации' },
@@ -123,8 +123,8 @@
             ru: 'Связи между репозиториями структурные, а не декларативные: клиенты опираются на опубликованные ядра, ядра следуют одной спецификации, а порты на других языках имеют одинаковое поведение и общие тест-векторы. Именно это позволяет держать каталог такого размера в рабочем состоянии.'
         },
         'eco.links': {
-            en: '<a href="/ecosystems.html">All ecosystems</a> · <a href="/projects.html">All 94 projects</a> · <a href="/libraries.html">All libraries</a>',
-            ru: '<a href="/ecosystems.html">Все экосистемы</a> · <a href="/projects.html">Все 94 проекта</a> · <a href="/libraries.html">Все библиотеки</a>'
+            en: '<a href="/ecosystems.html">All ecosystems</a> · <a href="/projects.html">All 95 projects</a> · <a href="/libraries.html">All libraries</a>',
+            ru: '<a href="/ecosystems.html">Все экосистемы</a> · <a href="/projects.html">Все 95 проектов</a> · <a href="/libraries.html">Все библиотеки</a>'
         },
 
 
