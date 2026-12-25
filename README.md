@@ -1,4 +1,4 @@
-# Smart Legion Lab Website <sup>v7.20.0</sup>
+# Smart Legion Lab Website <sup>v7.21.4</sup>
 
 The official website of Smart Legion Lab, a software research and development laboratory founded by Alexander Suvorov. It collects the lab's work in software architecture, open-source projects, cross-platform ecosystems and theoretical computer science research.
 
@@ -38,31 +38,31 @@ Content comes from JSON files in `data/`, refreshed by a scheduled GitHub Action
 
 The entry point: what the lab does, live counters, quick navigation to every section, links to GitHub, Zenodo and contacts.
 
-![Homepage](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/main-page.png)
+![Homepage](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/main-page.png)
 
 ### Research and publications
 
 Independent research in fundamental computer science: paradigm papers with DOI links, view and download statistics from Zenodo, ORCID and Zenodo profiles, and a dedicated [Zenodo community](https://zenodo.org/communities/smartlegionlab) where every paper is published in open access.
 
-![Research page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/research.png)
+![Research page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/research.png)
 
 ### Ecosystems
 
 Cross-platform ecosystems: one algorithm, many platforms. Each ecosystem has its own page with the full list of related projects, libraries and publications.
 
-![Ecosystems page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/ecosystems.png)
+![Ecosystems page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/ecosystems.png)
 
 ### Applications
 
 Every application built by the lab, filterable by type (`web`, `desktop`, `mobile`, `cli`, `bot`) or by author, with a dedicated page per application.
 
-![Applications page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/applications.png)
+![Applications page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/applications.png)
 
 ### Interactive
 
 Demos that open in the browser with no install, no server and no build. Every neural network here is written from scratch in pure JavaScript, trained live, visualised while it learns, can export and import its weights as JSON and stops automatically when it reaches the learning target.
 
-![Interactive page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/interactive.png)
+![Interactive page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/interactive.png)
 
 Neural networks:
 
@@ -84,25 +84,25 @@ Tools and games: SmartPassLib, a deterministic zero-storage password generator (
 
 All public repositories with description, topics and GitHub links, plus a dedicated page per project with full metadata.
 
-![Projects page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/projects.png)
+![Projects page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/projects.png)
 
 ### Libraries
 
 PyPI packages with live version badges and direct links to GitHub and PyPI.
 
-![Libraries page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/libraries.png)
+![Libraries page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/libraries.png)
 
 ### Articles
 
 Articles and blog posts published on Dev.to and elsewhere, with preview, tags and links to the full text.
 
-![Articles page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/articles.png)
+![Articles page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/articles.png)
 
 ### About
 
 The lab, the people and the way the work is organised.
 
-![About page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/about.png)
+![About page](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/about.png)
 
 ## Extra features
 
@@ -110,7 +110,7 @@ The lab, the people and the way the work is organised.
 
 A working terminal in the site, opened by the "Console" button in the bottom-left corner of every page.
 
-![Developer console](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/console.png)
+![Developer console](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/console.png)
 
 | Command             | Action                                                    |
 |---------------------|-----------------------------------------------------------|
@@ -127,7 +127,7 @@ A working terminal in the site, opened by the "Console" button in the bottom-lef
 
 The whole site as a solar system: the home page is the sun, sections are planets, individual pages are moons.
 
-![3D site map](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/universe.png)
+![3D site map](https://github.com/smartlegionlab/smartlegionlab.github.io/blob/master/data/images/screenshots/universe.png)
 
 Drag rotates the camera, scroll zooms, click sends the ship to an object, double-click opens details with a direct link. A history panel tracks the journeys of three visitors. Sections and pages are generated from `CONFIG` in `js/config.js`: every entry of `PROJECTS`, `LIBRARIES`, `ECOSYSTEMS`, `APPLICATIONS`, `INTERACTIVE`, `ARTICLES` and `RESEARCH` becomes a moon, and `PROFILES` yields the profile and resume pages. `sitemap.xml` is not fetched. Section links and labels live in `SECTION_DEFS` in the same file; adding an entry to `CONFIG` adds it to the map without further edits.
 
@@ -144,8 +144,8 @@ Markup pattern:
 
 ```html
 <div uk-lightbox="animation: scale; counter: true; nav: thumbnav">
-    <a href="/data/gallery/example/example-full.webp" data-type="image" data-caption="Main window">
-        <img src="/data/gallery/example/example-large.webp" alt="Main window">
+    <a href="/data/gallery/smart-password-manager-desktop/smartpassman1-full.webp" data-type="image" data-caption="Password manager">
+        <img src="/data/gallery/smart-password-manager-desktop/smartpassman1-large.webp" alt="Password manager">
     </a>
 </div>
 ```
@@ -154,7 +154,7 @@ Keyboard: `Esc` closes, `←` and `→` change the image, a click on the backgro
 
 ### Visual gallery
 
-`gallery.html` is the site-wide visual archive: 89 screenshots from 52 projects, including desktop, mobile, web, CLI, neural network, website and game screens. The viewer supports search, project and platform filters, deep links, keyboard and swipe navigation, zoom, fullscreen and a slideshow.
+`gallery.html` is the site-wide visual archive: 98 screenshots from 52 projects, including desktop, mobile, web, CLI, neural network, website and game screens. The viewer supports search, project and platform filters, deep links, keyboard and swipe navigation, zoom, fullscreen and a slideshow.
 
 All gallery images are local. The single source of truth is `data/gallery/gallery.json`; assets live next to it in `data/gallery/<repo>/`:
 
@@ -170,19 +170,32 @@ All gallery images are local. The single source of truth is `data/gallery/galler
 |---------|--------|
 | `python scripts/gallery.py sync` | discover sources, download changed files, rebuild WebP variants, update the manifest |
 | `python scripts/gallery.py rewrite` | replace remote image URLs in project pages with local gallery paths and curated captions |
-| `python scripts/gallery.py nav` | add the Gallery item to side navigation and footer |
 | `python scripts/gallery.py seo` | regenerate `sitemap-images.xml`, `robots.txt` and the `ImageGallery` JSON-LD block |
 | `python scripts/gallery.py check` | verify files, missing derivatives, unreviewed entries, stale references, image sitemap and schema |
-| `python scripts/gallery.py all` | run `sync`, `rewrite`, `nav` and `seo` in one pass |
+| `python scripts/gallery.py all` | run `sync`, `rewrite` and `seo` in one pass |
 
+| `scripts/nav.py`      | Single-source generation of the header navigation and mobile offcanvas menu |
 | `css/gallery-page.css` | Visual gallery grid, filters, fullscreen viewer and mobile layout |
 | `js/gallery.js`       | Gallery rendering, filters, deep links, viewer, zoom and slideshow      |
 | `data/gallery/gallery.json` | Single source of truth for gallery items and project metadata |
-| `scripts/gallery.py`  | Manual sync, page rewrite, navigation injection and integrity check |
+| `scripts/gallery.py`  | Manual sync, page rewrite and integrity check |
 
 The gallery is maintained manually. There is no scheduled workflow: run `all` after adding a project, adding a screenshot or changing an image in a repository. Logos, icons, badges, coverage reports and diagrams are deliberately excluded from the manifest. The script requires Python 3 and Pillow; `scripts/requirements.txt` lists the dependency.
 
-Google Images support is generated from the manifest: `sitemap-images.xml` lists every full image with title and caption, `robots.txt` points to both sitemaps, and `gallery.html` contains a static `ImageGallery` JSON-LD block with one `ImageObject` per screenshot. After deployment, submit `https://smartlegionlab.com/sitemap-images.xml` in Google Search Console.
+Google Images support is generated from the manifest: `sitemap-images.xml` lists every full image with title and caption plus the profile avatar for `/about.html` and both profile URLs, `robots.txt` points to both sitemaps, and `gallery.html` contains a static `ImageGallery` JSON-LD block with one `ImageObject` per screenshot. After deployment, submit `https://smartlegionlab.com/sitemap-images.xml` in Google Search Console.
+
+### Navigation
+
+The header and the mobile menu are generated from one definition in `scripts/nav.py`. The script rewrites the `<nav class="fixed-top-nav">` block and the `#offcanvas-menu` block on every page that already contains them, so the same ten sections are declared once: desktop label, full label and Bootstrap icon.
+
+On viewports of 1024 px and wider the header shows a single horizontal row with all sections and hides the burger. Below 1024 px the burger opens the UIkit offcanvas with the same list; the active section is marked with `aria-current="page"` and `uk-active`. Subpages inherit the active state of their section: `/projects/...` highlights Projects, `/research/...` highlights Research, `/profiles/...` highlights About.
+
+| Command | Action |
+|---------|--------|
+| `python3 scripts/nav.py` | regenerate the header and offcanvas on all pages |
+| `python3 scripts/nav.py check` | report pages whose navigation differs from the definition |
+
+Run the script after adding, removing or renaming a section, then bump the site version. Pages without `fixed-top-nav` (the resume and the 3D site map) are left untouched.
 
 ### Adaptive backgrounds
 
@@ -247,8 +260,13 @@ css/                        Global and per-page styles
 css/gallery.css             Image gallery overlay styles
 js/                         Site scripts
 js/lightbox.js              Image gallery control hint
-data/                       JSON data sources
-scripts/                    Data fetch scripts
+data/                       Gallery manifest, images, avatars and research PDFs
+data/gallery/               Catalogue WebP variants and gallery.json
+data/images/avatars/        Profile avatar
+data/images/screenshots/    Page screenshots used by this README
+data/images/sources/        Local originals for gallery entries without a remote repository
+data/research/              Downloadable publication PDFs
+scripts/                    Data fetch and gallery scripts
 uikit/                      UIkit distribution
 sitemap.xml                 Search engine sitemap
 ```

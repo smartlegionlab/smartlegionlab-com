@@ -85,7 +85,7 @@ def repo_from_source(source: str) -> str:
     gh = re.match(r"https://github\.com/[^/]+/([^/]+)/raw/", source)
     if gh:
         return gh.group(1)
-    local = re.match(r"/data/images/projects/([^/]+)/", source)
+    local = re.match(r"/data/images/(?:projects|sources)/([^/]+)/", source)
     if local:
         return local.group(1)
     return ""
@@ -212,7 +212,7 @@ def discover() -> dict[str, dict[str, Any]]:
             }
     extras = [
         {
-            "source": "/data/images/interactive.png",
+            "source": "/data/images/screenshots/interactive.png",
             "repo": "smartlegionlab.github.io",
             "name": "interactive.png",
             "page": "/interactive.html",
@@ -221,7 +221,7 @@ def discover() -> dict[str, dict[str, Any]]:
             "category": "website",
         },
         {
-            "source": "/data/images/tanks.png",
+            "source": "/data/images/sources/tanks/tanks.png",
             "repo": "tanks",
             "name": "tanks.png",
             "page": "/interactive/tanks.html",
@@ -230,7 +230,7 @@ def discover() -> dict[str, dict[str, Any]]:
             "category": "game",
         },
         {
-            "source": "/data/images/tetris.png",
+            "source": "/data/images/sources/tetris/tetris.png",
             "repo": "tetris",
             "name": "tetris.png",
             "page": "/interactive/tetris.html",
@@ -239,7 +239,7 @@ def discover() -> dict[str, dict[str, Any]]:
             "category": "game",
         },
         {
-            "source": "/data/images/linux-quest.png",
+            "source": "/data/images/sources/linux-quest/linux-quest.png",
             "repo": "linux-quest",
             "name": "linux-quest.png",
             "page": "/interactive/linux-quest.html",
@@ -548,7 +548,23 @@ def write_seo() -> int:
             f"      <image:caption>{xml_escape(item.get('description', ''))}</image:caption>",
             "    </image:image>",
         ])
-    lines.extend(["  </url>", "</urlset>", ""])
+    lines.extend(["  </url>"])
+    for page_path in ("/about.html", "/profiles/smartlegionlab.html", "/profiles/alexander-suvorov-sr-resume.html"):
+        lines.extend([
+            "  <url>",
+            f"    <loc>{BASE_URL}{page_path}</loc>",
+        ])
+        if lastmod:
+            lines.append(f"    <lastmod>{xml_escape(lastmod)}</lastmod>")
+        lines.extend([
+            "    <image:image>",
+            f"      <image:loc>{BASE_URL}/data/images/avatars/smartlegionlab.jpeg</image:loc>",
+            "      <image:title>Alexander Suvorov Sr.</image:title>",
+            "      <image:caption>Portrait of Alexander Suvorov Sr., founder of Smart Legion Lab.</image:caption>",
+            "    </image:image>",
+            "  </url>",
+        ])
+    lines.extend(["</urlset>", ""])
     IMAGE_SITEMAP.write_text("\n".join(lines), encoding="utf-8")
 
     robots = "\n".join([
@@ -594,8 +610,8 @@ def check() -> int:
             root = ET.parse(IMAGE_SITEMAP).getroot()
             locations = [node.text for node in root.iter("{http://www.google.com/schemas/sitemap-image/1.1}loc")]
             expected = [BASE_URL + item["full"] for item in items if item.get("include", True)]
-            if locations != expected:
-                problems.append(f"image sitemap mismatch: {len(locations)} of {len(expected)}")
+            if not set(expected).issubset(locations):
+                problems.append(f"image sitemap mismatch: {len(locations)} entries for {len(expected)} gallery images")
         except Exception as error:
             problems.append(f"image sitemap parse error: {error}")
     if not ROBOTS.exists() or "sitemap-images.xml" not in ROBOTS.read_text(encoding="utf-8"):
@@ -658,36 +674,9 @@ def rewrite_pages() -> int:
     return 0
 
 
-def inject_nav() -> int:
-    nav_old = '<li><a href="/projects.html"><i class="bi bi-code-slash uk-margin-small-right"></i>Projects</a></li>'
-    nav_new = nav_old + '\n            <li><a href="/gallery.html"><i class="bi bi-images uk-margin-small-right"></i>Gallery</a></li>'
-    nav_active_old = '<li class="uk-active"><a href="/projects.html"><i class="bi bi-code-slash uk-margin-small-right"></i>Projects</a></li>'
-    nav_active_new = nav_active_old + '\n            <li><a href="/gallery.html"><i class="bi bi-images uk-margin-small-right"></i>Gallery</a></li>'
-    footer_old = '<li><a href="/projects.html"><i class="bi bi-code-slash" aria-hidden="true"></i>Projects</a></li>'
-    footer_new = footer_old + '\n                    <li><a href="/gallery.html"><i class="bi bi-images" aria-hidden="true"></i>Gallery</a></li>'
-    changed = 0
-    for page in sorted(ROOT.rglob("*.html")):
-        if any(part in {".git", "uikit", "venv", ".venv", "node_modules"} for part in page.parts):
-            continue
-        text = page.read_text(encoding="utf-8")
-        original = text
-        if 'href="/gallery.html"><i class="bi bi-images uk-margin-small-right"></i>Gallery' not in text:
-            if nav_new not in text:
-                text = text.replace(nav_old, nav_new)
-            if nav_active_new not in text:
-                text = text.replace(nav_active_old, nav_active_new)
-        if footer_new not in text:
-            text = text.replace(footer_old, footer_new)
-        if text != original:
-            page.write_text(text, encoding="utf-8")
-            changed += 1
-    print(f"nav_pages_changed={changed}")
-    return 0
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build and maintain the local screenshot gallery")
-    parser.add_argument("command", choices=["sync", "check", "rewrite", "nav", "seo", "all"], nargs="?", default="sync")
+    parser.add_argument("command", choices=["sync", "check", "rewrite", "seo", "all"], nargs="?", default="sync")
     parser.add_argument("--curation", type=Path)
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
@@ -697,10 +686,6 @@ def main() -> int:
             return code
     if args.command in {"rewrite", "all"}:
         code = rewrite_pages()
-        if code:
-            return code
-    if args.command in {"nav", "all"}:
-        code = inject_nav()
         if code:
             return code
     if args.command in {"seo", "all"}:
