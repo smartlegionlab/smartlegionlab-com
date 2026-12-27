@@ -172,6 +172,22 @@ const CONFIG = {
             repo: "https://github.com/smartlegionlab/smartpasslib-js"
         },
         {
+            type: "Application",
+            title: "Babylonian Library",
+            author: "Alexander Suvorov Sr.",
+            authorLink: "/profiles/smartlegionlab.html",
+            owner: "smartlegionlab",
+            description: "A working, infinite <strong>Library of Babel</strong> in plain JavaScript: <strong>640 books</strong> per hexagonal room, <strong>410 pages</strong> per book, all generated from coordinates with no storage.",
+            features: [
+                { icon: "bi-book", value: "640", label: "books/room" },
+                { icon: "bi-file-text", value: "410", label: "pages/book" },
+                { icon: "bi-translate", value: "25/36/43", label: "symbols" },
+                { icon: "bi-infinity", label: "No storage" }
+            ],
+            tryLink: "/interactive/babylonian-library-js.html",
+            repo: "https://github.com/smartlegionlab/babylonian-library-js"
+        },
+        {
             type: "Game",
             title: "Tanks",
             author: "Alexander Suvorov Sr.",
@@ -1241,6 +1257,17 @@ const CONFIG = {
             viewLink: "/articles/project-babylonian-image-library.html"
         },
         {
+            title: "babylonian-library-js",
+            type: "Project notes",
+            author: "Alexander Suvorov Sr.",
+            authorLink: "/profiles/smartlegionlab.html",
+            owner: "smartlegionlab",
+            lang: "JavaScript",
+            description: "A working, infinite Library of Babel after Jorge Luis Borges in plain JavaScript. A single custom element generates 640 books per hexagon and 410 pages per book from coordinates alone.",
+            tags: ["babylonian-library", "javascript", "interactive"],
+            viewLink: "/articles/project-babylonian-library-js.html"
+        },
+        {
             title: "smart-task-manager",
             type: "Project notes",
             author: "Alexander Suvorov Sr.",
@@ -1513,7 +1540,7 @@ const CONFIG = {
             authorLink: "/profiles/smartlegionlab.html",
             owner: "smartlegionlab",
             description: "On-demand regeneration of data from a seed, with zero storage.",
-            apps: 8,
+            apps: 9,
             libs: 8,
             research: 2,
             eco: 2,
@@ -2204,7 +2231,18 @@ const CONFIG = {
             viewLink: "/projects/smart-audio-player.html",
             github: "https://github.com/smartlegionlab/smart-audio-player",
             links: [{ label: "Release", href: "https://github.com/smartlegionlab/smart-audio-player/releases/latest" }]
-        }
+        },
+        {
+            owner: "smartlegionlab",
+            author: "Alexander Suvorov Sr.",
+            authorLink: "/profiles/smartlegionlab.html",
+            lang: "Web",
+            title: "Babylonian Library JS",
+            description: "A working, infinite Library of Babel after Jorge Luis Borges, written in plain JavaScript. 640 books per hexagon, 410 pages per book and 3,200 characters per page, generated from coordinates alone.",
+            tags: ["babylonian-library", "javascript", "interactive"],
+            viewLink: "/projects/babylonian-library-js.html",
+            github: "https://github.com/smartlegionlab/babylonian-library-js"
+        },
     ],
     LIBRARIES: [
         {
@@ -2631,6 +2669,20 @@ const CONFIG = {
         }
     ],
     PROJECTS: [
+        {
+            owner: "smartlegionlab",
+            author: "Alexander Suvorov Sr.",
+            authorLink: "/profiles/smartlegionlab.html",
+            lang: "HTML",
+            langColor: "#e34c26",
+            langDark: false,
+            title: "smartlegionlab-com",
+            description: "Production source of the Smart Legion Lab website: static pages, shared configuration, statistics and localisation for the profile, research, ecosystems, applications and libraries catalogues.",
+            tags: ["smartlegionlab", "static-site", "web"],
+            viewLink: "https://smartlegionlab.com/",
+            github: "https://github.com/smartlegionlab/smartlegionlab-com",
+            links: [{ label: "Website", href: "https://smartlegionlab.com/", primary: true }]
+        },
         {
             owner: "smartlegionlab",
             author: "Alexander Suvorov Sr.",
@@ -3825,6 +3877,19 @@ const CONFIG = {
             owner: "smartlegionlab",
             author: "Alexander Suvorov Sr.",
             authorLink: "/profiles/smartlegionlab.html",
+            lang: "JavaScript",
+            langColor: "#f1e05a",
+            langDark: false,
+            title: "babylonian-library-js",
+            description: "A working, infinite Library of Babel after Jorge Luis Borges in plain JavaScript. A custom element with 640 books per hexagon, 410 pages per book and 3,200 characters per page, generated from coordinates with no storage.",
+            tags: ["babylonian-library", "javascript", "interactive"],
+            viewLink: "/projects/babylonian-library-js.html",
+            github: "https://github.com/smartlegionlab/babylonian-library-js"
+        },
+        {
+            owner: "smartlegionlab",
+            author: "Alexander Suvorov Sr.",
+            authorLink: "/profiles/smartlegionlab.html",
             lang: "Python",
             langColor: "#3572A5",
             langDark: false,
@@ -3987,5 +4052,5 @@ const CONFIG = {
             }
         }
     },
-    VERSION: "v7.23.0"
+    VERSION: "v7.25.1"
 };

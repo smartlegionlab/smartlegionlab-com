@@ -1,4 +1,4 @@
-# Smart Legion Lab Website <sup>v7.23.0</sup>
+# Smart Legion Lab Website <sup>v7.25.1</sup>
 
 The official website of Smart Legion Lab, a software research and development laboratory founded by Alexander Suvorov. It collects the lab's work in software architecture, open-source projects, cross-platform ecosystems and theoretical computer science research.
 
@@ -28,7 +28,7 @@ What it presents:
 - 50+ applications: desktop, web, mobile, CLI and Telegram bots
 - 8+ cross-platform ecosystems built on shared deterministic logic
 - 4 research paradigms with DOI publications on Zenodo
-- 13 browser demos that run live, with no install and no build: neural networks, games and utilities
+- 14 browser demos that run live, with no install and no build: neural networks, games and utilities
 
 Content comes from JSON files in `data/`, refreshed by a scheduled GitHub Actions workflow. Index pages (`projects.html`, `libraries.html`, `applications.html`, `interactive.html`, `articles.html`) render their cards on the client and support search and filtering by type, language and author.
 
